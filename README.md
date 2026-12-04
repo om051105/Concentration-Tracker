@@ -78,10 +78,10 @@ Get inspired with a new motivational quote every day! This section is automatica
 
 > **Quote of the Day:**
 > 
-> *"Everything you've ever wanted is on the other side of fear."*
+> *"The only way to do great work is to love what you do."*
 > 
-> — George Addair
+> — Steve Jobs
 
 ---
 
-*Last updated: 2026-12-02 | Automatically updated via GitHub Actions*
+*Last updated: 2026-12-04 | Automatically updated via GitHub Actions*
