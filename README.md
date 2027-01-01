@@ -78,10 +78,10 @@ Get inspired with a new motivational quote every day! This section is automatica
 
 > **Quote of the Day:**
 > 
-> *"It does not matter how slowly you go as long as you do not stop."*
+> *"Success is not final, failure is not fatal: it is the courage to continue that counts."*
 > 
-> — Confucius
+> — Winston Churchill
 
 ---
 
-*Last updated: 2026-12-31 | Automatically updated via GitHub Actions*
+*Last updated: 2027-01-01 | Automatically updated via GitHub Actions*
